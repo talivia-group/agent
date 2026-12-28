@@ -2,6 +2,8 @@
 
 # Talivia Agent Kit
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-talivia-group-agent-a6c7d07a/badge.svg)](https://www.tensorblock.co/mcp/servers/github-talivia-group-agent-a6c7d07a)
+
 **Revenue-first website analytics that your AI agent can install, connect, and verify for you.**
 
 Talivia shows founders which referrers, campaigns, pages, search keywords, and customer journeys turn visits into revenue. `@talivia/agent` connects Codex, Claude Code, ChatGPT, OpenClaw, Hermes, and other MCP clients to Talivia so an agent can finish the analytics setup inside your project - not just paste a tracking snippet and hope it works.
